@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Profile Card Generator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Form Section -->
+    <section class="form-section">
+        <h2>Profile Card Generator</h2>
+
+        <form id="profileForm">
+
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter Full Name" required>
+            </div>
+
+            <div class="input-box">
+                <label>Role / Title</label>
+                <input type="text" id="role" placeholder="Enter Role" required>
+            </div>
+
+            <div class="input-box">
+                <label>Skill Tag</label>
+                <input type="text" id="skill" placeholder="Enter Skill" required>
+            </div>
+
+            <button type="submit" class="btn">
+                Generate Card
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Preview Section -->
+    <section class="preview hidden" id="preview">
+
+        <div class="card" id="card">
+            <div class="circle"></div>
+            <h2 id="cardName">Your Name</h2>
+            <h4 id="cardRole">Frontend Developer</h4>
+            <p id="cardSkill">HTML • CSS • JavaScript</p>
+        </div>
+
+        <button id="downloadBtn" class="download-btn">
+            Save / Download PDF
+        </button>
+
+    </section>
+
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
